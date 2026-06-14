@@ -1,0 +1,9 @@
+# VS缓存与编译输出
+.vs/
+x64/
+Debug/
+Release/
+*.obj
+*.exe
+*.pdb
+*.ilk

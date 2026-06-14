@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u4E8E\u535A\u6DB5\\Desktop\\wuziqi\\wuziqi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0E970041-D2FA-4FD6-B146-9BF80F36600B}|wuziqi\\wuziqi.vcxproj|C:\\Users\\\u4E8E\u535A\u6DB5\\Desktop\\wuziqi\\wuziqi\\wuziqi\\\u6E90.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0E970041-D2FA-4FD6-B146-9BF80F36600B}|wuziqi\\wuziqi.vcxproj|solutionrelative:wuziqi\\\u6E90.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u6E90.cpp",
+              "DocumentMoniker": "C:\\Users\\\u4E8E\u535A\u6DB5\\Desktop\\wuziqi\\wuziqi\\wuziqi\\\u6E90.cpp",
+              "RelativeDocumentMoniker": "wuziqi\\\u6E90.cpp",
+              "ToolTip": "C:\\Users\\\u4E8E\u535A\u6DB5\\Desktop\\wuziqi\\wuziqi\\wuziqi\\\u6E90.cpp",
+              "RelativeToolTip": "wuziqi\\\u6E90.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-14T15:08:37.598Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
